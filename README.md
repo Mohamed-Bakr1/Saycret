@@ -88,11 +88,11 @@ Next priorities in development:
 ---
 
 ## 🛠️ Tech Stack
-- **Backend:** Node.js + Express  
-- **Database:** MongoDB / SQL (specify which one you’re using)  
-- **Authentication:** JWT + bcrypt  
-- **Real-time Communication:** WebSockets (planned)  
-- **Frontend (planned):** React.js or templating engine  
+- **Backend:** ASP.NET Core + EF Core  
+- **Database:** SQL Server 
+- **Authentication:** ASP.NET Identity + JWT
+- **Real-time Communication:**SignalR  
+- **Frontend (planned):** React.js  
 
 ---
 
